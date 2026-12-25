@@ -16,7 +16,7 @@
 
 ## About me
 
-I'm a **full-stack developer** and **bootcamp instructor** at GoMyCode Bardo.
+I'm a **full-stack developer** and **bootcamp instructor** at GoMyCode.
 I build web and mobile apps end to end, from the database to the last pixel, and I teach others to do the same.
 Lately I care most about **calm, accessible UI** and **offline-first apps** that respect people's privacy.
 
